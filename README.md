@@ -66,8 +66,8 @@
 需要 Python 3.10+ 与 Pillow（`pip install pillow`）：
 
 ```bash
-git clone https://github.com/lenkel/antigravity-theme-plugun-ay.git
-cd antigravity-theme-plugun-ay
+git clone https://github.com/lenkel/antigravity-theme-plugin-ay.git
+cd antigravity-theme-plugin-ay
 python scripts/build_and_install.py
 ```
 
