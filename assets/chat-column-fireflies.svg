@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="composer-aura-amber" cx="50%" cy="95%" r="52%">
+      <stop offset="0%" stop-color="#F6D365" stop-opacity="0.13"/>
+      <stop offset="38%" stop-color="#F6D365" stop-opacity="0.05"/>
+      <stop offset="75%" stop-color="#9EF0B8" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#0B1215" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="composer-aura-cyan" cx="50%" cy="98%" r="44%">
+      <stop offset="0%" stop-color="#9EF0B8" stop-opacity="0.09"/>
+      <stop offset="48%" stop-color="#9EF0B8" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#0B1215" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="cc-glow-amber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7CE" stop-opacity="0.98"/>
+      <stop offset="30%" stop-color="#F6D365" stop-opacity="0.62"/>
+      <stop offset="66%" stop-color="#F6D365" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F6D365" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="cc-glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EEFFF6" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#9EF0B8" stop-opacity="0.56"/>
+      <stop offset="66%" stop-color="#9EF0B8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#9EF0B8" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .aura-breathe { animation: cc-aura 11s ease-in-out infinite; }
+    .cdrift-1 { animation: cc-rise-1 15s ease-in-out infinite; }
+    .cdrift-2 { animation: cc-rise-2 17s ease-in-out infinite; }
+    .cdrift-3 { animation: cc-rise-3 19s ease-in-out infinite; }
+    .cdrift-4 { animation: cc-rise-4 14s ease-in-out infinite; }
+    .cp-bright { animation: cc-pulse-bright 6s ease-in-out infinite; }
+    .cp-mid    { animation: cc-pulse-mid 6.8s ease-in-out infinite; }
+    .cp-soft   { animation: cc-pulse-soft 7.6s ease-in-out infinite; }
+    .cp-subtle { animation: cc-pulse-subtle 8s ease-in-out infinite; }
+
+    @keyframes cc-aura {
+      0%, 100% { opacity: 0.72; }
+      50%      { opacity: 1.0; }
+    }
+    @keyframes cc-rise-1 {
+      0%   { transform: translate(0px, 14px); }
+      30%  { transform: translate(16px, -10px); }
+      65%  { transform: translate(-8px, -32px); }
+      100% { transform: translate(0px, 14px); }
+    }
+    @keyframes cc-rise-2 {
+      0%   { transform: translate(0px, 10px); }
+      28%  { transform: translate(-18px, -12px); }
+      62%  { transform: translate(10px, -28px); }
+      100% { transform: translate(0px, 10px); }
+    }
+    @keyframes cc-rise-3 {
+      0%   { transform: translate(0px, 8px); }
+      35%  { transform: translate(20px, -16px); }
+      70%  { transform: translate(6px, -36px); }
+      100% { transform: translate(0px, 8px); }
+    }
+    @keyframes cc-rise-4 {
+      0%   { transform: translate(0px, 12px); }
+      32%  { transform: translate(-14px, -18px); }
+      68%  { transform: translate(-24px, -6px); }
+      100% { transform: translate(0px, 12px); }
+    }
+    @keyframes cc-pulse-bright {
+      0%, 100% { opacity: 0.16; }
+      42%      { opacity: 0.90; }
+      70%      { opacity: 0.42; }
+    }
+    @keyframes cc-pulse-mid {
+      0%, 100% { opacity: 0.12; }
+      45%      { opacity: 0.72; }
+      74%      { opacity: 0.30; }
+    }
+    @keyframes cc-pulse-soft {
+      0%, 100% { opacity: 0.14; }
+      46%      { opacity: 0.66; }
+      74%      { opacity: 0.32; }
+    }
+    @keyframes cc-pulse-subtle {
+      0%, 100% { opacity: 0.10; }
+      48%      { opacity: 0.54; }
+      76%      { opacity: 0.22; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aura-breathe, .cdrift-1, .cdrift-2, .cdrift-3, .cdrift-4,
+      .cp-bright, .cp-mid, .cp-soft, .cp-subtle {
+        animation: none !important;
+      }
+      .aura-breathe { opacity: 0.85; }
+      .cp-bright    { opacity: 0.66; }
+      .cp-mid       { opacity: 0.50; }
+      .cp-soft      { opacity: 0.46; }
+      .cp-subtle    { opacity: 0.34; }
+    }
+  </style>
+
+  <g class="aura-breathe">
+    <rect x="0" y="680" width="1000" height="320" fill="url(#composer-aura-amber)"/>
+    <rect x="0" y="760" width="1000" height="240" fill="url(#composer-aura-cyan)"/>
+  </g>
+  <svg x="0" y="620" width="1000" height="380" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax meet">
+    <g id="composer-fireflies">
+      <g transform="translate(85 228)">
+        <g class="cdrift-1" style="animation-duration:13.8s;animation-delay:-2.1s">
+          <g class="cp-bright" style="animation-duration:5.8s;animation-delay:-1.1s">
+            <circle r="10.8" fill="url(#cc-glow-amber)"/>
+            <circle r="2.0" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(195 196)">
+        <g class="cdrift-2" style="animation-duration:11.6s;animation-delay:-6.4s">
+          <g class="cp-bright" style="animation-duration:5.2s;animation-delay:-3.2s">
+            <circle r="6.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="1.3" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(315 218)">
+        <g class="cdrift-3" style="animation-duration:17.4s;animation-delay:-9.2s">
+          <g class="cp-soft" style="animation-duration:7.4s;animation-delay:-4.6s">
+            <circle r="15.5" fill="url(#cc-glow-amber)"/>
+            <circle r="2.6" fill="#FFF8D6" fill-opacity="0.84"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(455 188)">
+        <g class="cdrift-4" style="animation-duration:12.4s;animation-delay:-3.8s">
+          <g class="cp-bright" style="animation-duration:5.5s;animation-delay:-0.7s">
+            <circle r="6.8" fill="url(#cc-glow-amber)"/>
+            <circle r="1.3" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(585 210)">
+        <g class="cdrift-1" style="animation-duration:14.9s;animation-delay:-11.3s">
+          <g class="cp-bright" style="animation-duration:6.2s;animation-delay:-2.9s">
+            <circle r="10.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="2.0" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(710 194)">
+        <g class="cdrift-2" style="animation-duration:13.2s;animation-delay:-5.1s">
+          <g class="cp-bright" style="animation-duration:5.9s;animation-delay:-4.1s">
+            <circle r="10.8" fill="url(#cc-glow-amber)"/>
+            <circle r="2.0" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(825 224)">
+        <g class="cdrift-3" style="animation-duration:18.6s;animation-delay:-14.0s">
+          <g class="cp-soft" style="animation-duration:7.8s;animation-delay:-1.8s">
+            <circle r="15.5" fill="url(#cc-glow-cyan)"/>
+            <circle r="2.6" fill="#EEFFF6" fill-opacity="0.84"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(920 206)">
+        <g class="cdrift-4" style="animation-duration:14.1s;animation-delay:-7.7s">
+          <g class="cp-bright" style="animation-duration:6.0s;animation-delay:-3.5s">
+            <circle r="10.8" fill="url(#cc-glow-amber)"/>
+            <circle r="2.0" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(150 118)">
+        <g class="cdrift-4" style="animation-duration:15.6s;animation-delay:-4.5s">
+          <g class="cp-mid" style="animation-duration:6.4s;animation-delay:-2.2s">
+            <circle r="6.8" fill="url(#cc-glow-amber)"/>
+            <circle r="1.3" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(395 102)">
+        <g class="cdrift-1" style="animation-duration:16.8s;animation-delay:-10.4s">
+          <g class="cp-mid" style="animation-duration:6.8s;animation-delay:-5.0s">
+            <circle r="10.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="2.0" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(645 112)">
+        <g class="cdrift-2" style="animation-duration:14.4s;animation-delay:-1.9s">
+          <g class="cp-mid" style="animation-duration:6.1s;animation-delay:-0.5s">
+            <circle r="6.8" fill="url(#cc-glow-amber)"/>
+            <circle r="1.3" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(865 124)">
+        <g class="cdrift-3" style="animation-duration:16.2s;animation-delay:-8.6s">
+          <g class="cp-mid" style="animation-duration:6.6s;animation-delay:-3.8s">
+            <circle r="6.8" fill="url(#cc-glow-amber)"/>
+            <circle r="1.3" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(36 298)">
+        <g class="cdrift-2" style="animation-duration:15.2s;animation-delay:-6.0s">
+          <g class="cp-bright" style="animation-duration:6.3s;animation-delay:-1.5s">
+            <circle r="10.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="2.0" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(964 292)">
+        <g class="cdrift-1" style="animation-duration:16.0s;animation-delay:-12.2s">
+          <g class="cp-bright" style="animation-duration:6.5s;animation-delay:-4.3s">
+            <circle r="10.8" fill="url(#cc-glow-amber)"/>
+            <circle r="2.0" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg x="0" y="0" width="100" height="640" viewBox="0 0 100 640" preserveAspectRatio="xMinYMid meet">
+    <g id="upper-left-fireflies">
+      <g transform="translate(32 175)">
+        <g class="cdrift-1" style="animation-duration:18.4s;animation-delay:-3.6s">
+          <g class="cp-subtle" style="animation-duration:7.6s;animation-delay:-2.0s">
+            <circle r="6.8" fill="url(#cc-glow-amber)"/>
+            <circle r="1.3" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(46 435)">
+        <g class="cdrift-2" style="animation-duration:20.8s;animation-delay:-11.2s">
+          <g class="cp-subtle" style="animation-duration:8.4s;animation-delay:-5.1s">
+            <circle r="10.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="2.0" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg x="900" y="0" width="100" height="640" viewBox="0 0 100 640" preserveAspectRatio="xMaxYMid meet">
+    <g id="upper-right-fireflies">
+      <g transform="translate(68 215)">
+        <g class="cdrift-2" style="animation-duration:19.6s;animation-delay:-7.4s">
+          <g class="cp-subtle" style="animation-duration:8.0s;animation-delay:-3.4s">
+            <circle r="10.8" fill="url(#cc-glow-amber)"/>
+            <circle r="2.0" fill="#FFF8D6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(54 470)">
+        <g class="cdrift-1" style="animation-duration:17.8s;animation-delay:-14.1s">
+          <g class="cp-subtle" style="animation-duration:7.2s;animation-delay:-1.1s">
+            <circle r="6.8" fill="url(#cc-glow-cyan)"/>
+            <circle r="1.3" fill="#EEFFF6" fill-opacity="0.96"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+</svg>

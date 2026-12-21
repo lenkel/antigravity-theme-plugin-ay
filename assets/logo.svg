@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="logo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1215"/>
+      <stop offset="100%" stop-color="#172A33"/>
+    </linearGradient>
+    <radialGradient id="logo-amber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7D6" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#F6D365" stop-opacity="0.78"/>
+      <stop offset="68%" stop-color="#F6D365" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F6D365" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="logo-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EBFFF5" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#9EF0B8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#9EF0B8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#logo-bg)"/>
+  <path d="M0 94 Q32 76 64 88 T128 84 L128 128 L0 128 Z" fill="#080E11"/>
+  <path d="M0 104 Q44 92 84 102 T128 96 L128 128 L0 128 Z" fill="#0B1215" opacity="0.85"/>
+  <circle cx="52" cy="52" r="24" fill="url(#logo-amber)"/>
+  <circle cx="52" cy="52" r="4.2" fill="#FFF8DC"/>
+  <circle cx="84" cy="40" r="14" fill="url(#logo-cyan)"/>
+  <circle cx="84" cy="40" r="2.5" fill="#EEFFF6"/>
+  <circle cx="76" cy="70" r="11" fill="url(#logo-amber)"/>
+  <circle cx="76" cy="70" r="2.0" fill="#FFF7D6"/>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "firefly-night",
+  "label": "夏夜微光 · Firefly Night",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1215",
+    "foreground": "#E2E8F0",
+    "primary": "#F6D365",
+    "primaryForeground": "#0B1215",
+    "codeForeground": "#9EF0B8",
+    "sidebar": "#0E171BD9",
+    "card": "#111C21D8",
+    "homeGlow": "#F6D36518",
+    "border": "#8A9BA82E",
+    "cardBorder": "#9EF0B828",
+    "link": "#9EF0B8",
+    "success": "#7CE0A3",
+    "warning": "#F6D365",
+    "error": "#F28B82",
+    "sidebarStrong": "#0D161A",
+    "cardStrong": "#142127",
+    "borderStrong": "#8A9BA855",
+    "cardBorderStrong": "#9EF0B848"
+  },
+  "syntax": {
+    "comment": "#6E8391",
+    "punctuation": "#8A9BA8",
+    "property": "#7DD3C8",
+    "deleted": "#F28B82",
+    "inserted": "#9EF0B8",
+    "tag": "#82B1FF",
+    "constant": "#F7B267",
+    "number": "#F7B267",
+    "string": "#9EF0B8",
+    "attrName": "#F6D365",
+    "builtin": "#7DD3C8",
+    "operator": "#A3B8C8",
+    "variable": "#E2E8F0",
+    "attrValue": "#9EF0B8",
+    "keyword": "#B4A7F5",
+    "function": "#F6D365",
+    "className": "#FFE28A",
+    "regex": "#7DD3C8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-firefly-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-fireflies.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

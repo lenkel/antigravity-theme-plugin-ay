@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Whisper-soft airy sky-breeze gradient along the bottom (zero circular glow dots) -->
+    <linearGradient id="cs-breeze-tint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.0"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Translucent Makoto Shinkai wind-ribbon stroke gradients -->
+    <linearGradient id="wind-ribbon-sky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="wind-ribbon-mint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#34D399" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#BAE6FD" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wind-line-1 {
+      stroke-dasharray: 220 980;
+      animation: cs-wind-sweep 13s ease-in-out infinite;
+    }
+    .wind-line-2 {
+      stroke-dasharray: 180 1020;
+      animation: cs-wind-sweep 16.5s ease-in-out -5.8s infinite;
+    }
+    .wind-line-3 {
+      stroke-dasharray: 150 1050;
+      animation: cs-wind-sweep 19s ease-in-out -11.4s infinite;
+    }
+
+    .cglide-1 { animation: cs-leaf-1 17s ease-in-out infinite; }
+    .cglide-2 { animation: cs-leaf-2 19s ease-in-out infinite; }
+    .cglide-3 { animation: cs-leaf-3 18s ease-in-out infinite; }
+
+    @keyframes cs-wind-sweep {
+      0%   { stroke-dashoffset: 420; opacity: 0.0; }
+      18%  { opacity: 0.72; }
+      72%  { opacity: 0.55; }
+      100% { stroke-dashoffset: -920; opacity: 0.0; }
+    }
+
+    @keyframes cs-leaf-1 {
+      0%   { transform: translate(-34px, 16px) rotate(-18deg); opacity: 0.0; }
+      16%  { opacity: 0.82; }
+      52%  { transform: translate(18px, -14px) rotate(16deg); opacity: 0.88; }
+      84%  { opacity: 0.58; }
+      100% { transform: translate(68px, -34px) rotate(-12deg); opacity: 0.0; }
+    }
+    @keyframes cs-leaf-2 {
+      0%   { transform: translate(-28px, 6px) rotate(14deg); opacity: 0.0; }
+      18%  { opacity: 0.78; }
+      55%  { transform: translate(24px, -10px) rotate(-20deg); opacity: 0.85; }
+      86%  { opacity: 0.50; }
+      100% { transform: translate(62px, -24px) rotate(10deg); opacity: 0.0; }
+    }
+    @keyframes cs-leaf-3 {
+      0%   { transform: translate(-24px, 20px) rotate(-10deg); opacity: 0.0; }
+      20%  { opacity: 0.80; }
+      58%  { transform: translate(20px, -18px) rotate(22deg); opacity: 0.86; }
+      88%  { opacity: 0.48; }
+      100% { transform: translate(56px, -40px) rotate(-14deg); opacity: 0.0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wind-line-1, .wind-line-2, .wind-line-3,
+      .cglide-1, .cglide-2, .cglide-3 {
+        animation: none !important;
+      }
+      .wind-line-1, .wind-line-2, .wind-line-3 { opacity: 0.25; stroke-dashoffset: 0; }
+      .cglide-1, .cglide-2, .cglide-3 { opacity: 0.65; }
+    }
+  </style>
+
+  <!-- Subtle bottom airy breeze tint -->
+  <rect x="0" y="760" width="1000" height="240" fill="url(#cs-breeze-tint)"/>
+
+  <!-- Stretch-Safe Bottom Composer Summer Breeze Band: Wind Ribbons + Leaves + Dandelion Seeds -->
+  <svg x="0" y="620" width="1000" height="380" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax meet">
+    <g id="cs-wind-ribbons" fill="none" stroke-linecap="round">
+      <path class="wind-line-1" d="M 30 238 Q 260 192, 510 212 T 965 152" stroke="url(#wind-ribbon-sky)" stroke-width="1.6"/>
+      <path class="wind-line-2" d="M 75 182 Q 340 144, 600 168 T 940 108" stroke="url(#wind-ribbon-mint)" stroke-width="1.3"/>
+      <path class="wind-line-3" d="M 20 278 Q 290 245, 560 256 T 985 204" stroke="url(#wind-ribbon-sky)" stroke-width="1.15"/>
+    </g>
+    <g id="cs-composer-leaves-and-seeds">
+      <g transform="translate(145 225) scale(1.05)">
+        <g class="cglide-1" style="animation-duration:16.5s;animation-delay:-2.4s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#2D9D6E" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#A7F3D0" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#2D9D6E" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(370 175) scale(0.88)">
+        <g class="cglide-2" style="animation-duration:19.2s;animation-delay:-9.1s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#4BB587" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#D1FAE5" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#4BB587" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(615 210) scale(0.96)">
+        <g class="cglide-3" style="animation-duration:17.8s;animation-delay:-5.6s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#1E825E" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#86EFAC" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#1E825E" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(825 168) scale(0.82)">
+        <g class="cglide-1" style="animation-duration:20.4s;animation-delay:-13.2s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#2D9D6E" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#A7F3D0" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#2D9D6E" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(925 275) scale(0.92)">
+        <g class="cglide-2" style="animation-duration:15.8s;animation-delay:-4.0s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#4BB587" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#D1FAE5" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#4BB587" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(85 172) scale(1.0)">
+        <g class="cglide-2" style="animation-duration:18.6s;animation-delay:-6.8s">
+            <path d="M0 7 L0 -2" stroke="#3898C8" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#3898C8" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(275 128) scale(0.9)">
+        <g class="cglide-3" style="animation-duration:21.0s;animation-delay:-12.5s">
+            <path d="M0 7 L0 -2" stroke="#5E8EA6" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#5E8EA6" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(510 150) scale(1.08)">
+        <g class="cglide-1" style="animation-duration:17.2s;animation-delay:-3.1s">
+            <path d="M0 7 L0 -2" stroke="#3898C8" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#3898C8" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(745 232) scale(0.94)">
+        <g class="cglide-3" style="animation-duration:19.8s;animation-delay:-10.4s">
+            <path d="M0 7 L0 -2" stroke="#5E8EA6" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#5E8EA6" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+
+  <!-- Stretch-Safe Upper Margins (1 leaf + 2 dandelion seeds, never entering center code area) -->
+  <svg x="0" y="0" width="100" height="640" viewBox="0 0 100 640" preserveAspectRatio="xMinYMid meet">
+    <g id="cs-upper-left">
+      <g transform="translate(42 235) scale(0.85)">
+        <g class="cglide-2" style="animation-duration:20.5s;animation-delay:-4.8s">
+            <path d="M0 7 L0 -2" stroke="#3898C8" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#3898C8" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg x="900" y="0" width="100" height="640" viewBox="0 0 100 640" preserveAspectRatio="xMaxYMid meet">
+    <g id="cs-upper-right">
+      <g transform="translate(58 190) scale(0.78)">
+        <g class="cglide-1" style="animation-duration:19.4s;animation-delay:-8.3s">
+            <path d="M-9 1.5 C-5 -4.5, 3 -5, 10 -1 C5 4.5, -3 5, -9 1.5 Z" fill="#4BB587" fill-opacity="0.62"/>
+            <path d="M-8 1.2 Q1 -0.6 9 -0.9" stroke="#D1FAE5" stroke-width="0.75" fill="none" stroke-opacity="0.80" stroke-linecap="round"/>
+            <path d="M-9 1.5 L-11.5 2.6" stroke="#4BB587" stroke-width="0.8" stroke-opacity="0.58" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(48 460) scale(0.82)">
+        <g class="cglide-3" style="animation-duration:21.6s;animation-delay:-14.2s">
+            <path d="M0 7 L0 -2" stroke="#5E8EA6" stroke-width="0.65" stroke-opacity="0.55" stroke-linecap="round"/>
+            <ellipse cx="0" cy="8.2" rx="1.05" ry="2.0" fill="#6B8B7B" fill-opacity="0.62"/>
+            <path d="M0 -2 L-6 -6.5 M0 -2 L-3.8 -8.2 M0 -2 L-1.2 -9 M0 -2 L1.4 -9 M0 -2 L4 -8.2 M0 -2 L6.2 -6.5" stroke="#5E8EA6" stroke-width="0.62" stroke-opacity="0.62" stroke-linecap="round"/>
+            <path d="M-5.5 -6.2 Q0 -9.8 5.5 -6.2" stroke="#FFFFFF" stroke-width="0.9" fill="none" stroke-opacity="0.78" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+</svg>

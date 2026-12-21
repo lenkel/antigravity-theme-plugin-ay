@@ -1,0 +1,62 @@
+{
+  "id": "clear-stream",
+  "label": "晴空溪畔 · Clear Stream",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3F8FB",
+    "foreground": "#132630",
+    "primary": "#156EB8",
+    "primaryForeground": "#F8FCFF",
+    "codeForeground": "#0B756A",
+    "sidebar": "#EAF3F8D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#38BDF824",
+    "border": "#476E8226",
+    "cardBorder": "#1A84C62E",
+    "link": "#0E7490",
+    "success": "#157A58",
+    "warning": "#B4690E",
+    "error": "#C83E4D",
+    "sidebarStrong": "#E4EFF6",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#476E824D",
+    "cardBorderStrong": "#156EB84D"
+  },
+  "syntax": {
+    "comment": "#607B8B",
+    "punctuation": "#506D7E",
+    "property": "#0D766E",
+    "deleted": "#C83E4D",
+    "inserted": "#157A58",
+    "tag": "#156EB8",
+    "constant": "#B45309",
+    "number": "#B45309",
+    "string": "#147A5C",
+    "attrName": "#0369A1",
+    "builtin": "#0D766E",
+    "operator": "#3B5A6C",
+    "variable": "#132630",
+    "attrValue": "#147A5C",
+    "keyword": "#5B46C8",
+    "function": "#156EB8",
+    "className": "#0F6E8C",
+    "regex": "#9A3412"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-clear-stream.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-clear-stream-bg.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-clear-stream-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
